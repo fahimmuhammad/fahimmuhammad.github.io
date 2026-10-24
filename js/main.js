@@ -22,7 +22,7 @@
         'SELECT *', 'git push', 'console.log()', 'PHP', 'MySQL',
         'HTML', 'CSS', 'Tailwind', 'C++', 'int main()', 'echo',
         '#include', 'git commit', 'WHERE id=', 'async/await',
-        '#!/bin/bash', 'chmod 755', 'nmap -sV', 'ssh', 'curl',
+        'import torch', 'model.fit()', 'RAG', 'embeddings', 'curl',
         'df.head()', 'import pandas', 'model.fit()', 'ReLU',
         'Java', 'Linux', 'git clone', 'npm i', 'fetch()',
         'JOIN', '$var', 'class {}', 'return', '0xFF', 'epoch:',
@@ -142,11 +142,11 @@ AOS.init({
 // ── Typed.js (Hero Typewriter) ───────────────────────────
 new Typed('#typed', {
     strings: [
-        'Web Developer',
-        'Software Engineer',
-        'ML Enthusiast',
-        'Ethical Hacking Learner',
-        'Full Stack Dev',
+        'Junior AI Engineer',
+        'Machine Learning Engineer',
+        'GenAI & RAG Developer',
+        'Deep Learning Practitioner',
+        'Full-Stack Web Developer',
     ],
     typeSpeed: 60,
     backSpeed: 35,
