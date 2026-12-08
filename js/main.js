@@ -143,10 +143,9 @@ AOS.init({
 new Typed('#typed', {
     strings: [
         'Junior AI Engineer',
-        'Machine Learning Engineer',
-        'GenAI & RAG Developer',
-        'Deep Learning Practitioner',
-        'Full-Stack Web Developer',
+        'Computer Science Graduate',
+        'Machine Learning & AI',
+        'Web Developer',
     ],
     typeSpeed: 60,
     backSpeed: 35,
